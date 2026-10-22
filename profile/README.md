@@ -15,7 +15,7 @@
 **Lujayn Infoways** is a web and mobile development company based in Ahmedabad, India.
 We build high-performance websites, online stores and apps for businesses across the US, UK, Australia and India.
 
-[![Google Reviews](https://img.shields.io/badge/Google_Reviews-5.0_%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85_%2863%29-FBBC05?style=for-the-badge&logo=google&logoColor=white)](GOOGLE-REVIEWS-LINK)
+[![Google Reviews](https://img.shields.io/badge/Google_Reviews-5.0_%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85_%2863%29-FBBC05?style=for-the-badge&logo=google&logoColor=white)](https://share.google/vyCQBOkWDRsz1Mp6K)
 
 [![Website](https://img.shields.io/badge/Website-lujayninfoways.com-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://lujayninfoways.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Lujayn_Infoways-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/lujayn-infoways/)
@@ -100,7 +100,7 @@ A few websites we've built — see the full list on our [portfolio](https://luja
 
 <div align="center">
 
-[![Google Reviews](https://img.shields.io/badge/Rated_5.0_on_Google-63_reviews-FBBC05?style=for-the-badge&logo=google&logoColor=white)](GOOGLE-REVIEWS-LINK)
+[![Google Reviews](https://img.shields.io/badge/Rated_5.0_on_Google-63_reviews-FBBC05?style=for-the-badge&logo=google&logoColor=white)](https://share.google/vyCQBOkWDRsz1Mp6K)
 
 </div>
 
