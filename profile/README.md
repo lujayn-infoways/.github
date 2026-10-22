@@ -1,4 +1,4 @@
-<!-- Save this file as: profile/README.md inside a public repo named ".github" under your GitHub organization -->
+<!-- Save this file as: profile/README.md (logos go in the same profile folder) -->
 
 <div align="center">
 
@@ -14,6 +14,8 @@
 
 **Lujayn Infoways** is a web and mobile development company based in Ahmedabad, India.
 We build high-performance websites, online stores and apps for businesses across the US, UK, Australia and India.
+
+[![Google Reviews](https://img.shields.io/badge/Google_Reviews-5.0_%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85_%2863%29-FBBC05?style=for-the-badge&logo=google&logoColor=white)](GOOGLE-REVIEWS-LINK)
 
 [![Website](https://img.shields.io/badge/Website-lujayninfoways.com-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://lujayninfoways.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Lujayn_Infoways-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/lujayn-infoways/)
@@ -69,15 +71,13 @@ We build high-performance websites, online stores and apps for businesses across
 
 ## ⭐ Open-source projects
 
-<!-- Add a row for each public repo you publish. Replace YOUR-ORG with your GitHub organization username. -->
-
+<!-- When a repo is published, add a table here, for example:
 | Project | Description | Tech |
 |---|---|---|
-| **[wp-starter-theme](https://github.com/YOUR-ORG/wp-starter-theme)** | Lightweight, performance-focused WordPress starter theme | WordPress, PHP |
-| **[woo-custom-checkout](https://github.com/YOUR-ORG/woo-custom-checkout)** | WooCommerce plugin to add and manage custom checkout fields | WooCommerce, PHP |
-| **[bricks-components](https://github.com/YOUR-ORG/bricks-components)** | Reusable sections and templates for Bricks Builder | Bricks, CSS |
+| **[repo-name](https://github.com/lujayn-infoways/repo-name)** | Short description | WordPress, PHP |
+-->
 
-> 🔧 Coming soon — more themes, plugins and tools from our team.
+> 🔧 **Coming soon** — free WordPress themes, WooCommerce plugins and Bricks Builder components from our team.
 
 ---
 
@@ -96,10 +96,32 @@ A few websites we've built — see the full list on our [portfolio](https://luja
 
 ---
 
+## ⭐ What our clients say
+
+<div align="center">
+
+[![Google Reviews](https://img.shields.io/badge/Rated_5.0_on_Google-63_reviews-FBBC05?style=for-the-badge&logo=google&logoColor=white)](GOOGLE-REVIEWS-LINK)
+
+</div>
+
+> *"Akram and his team have done a fantastic job developing our Joomla component, working above and beyond to meet our deadlines."*
+> — **Lucky Clarke**, Australia
+
+> *"Akram did an amazing job as always on this website. Would definitely recommend him to anyone looking for web design work."*
+> — **Matthew Carter**, United Kingdom
+
+> *"Great working with Jalil and his team — very experienced with WooCommerce, Divi, WordPress and plugin building."*
+> — **Murtaza Husain**, India
+
+👉 [Read all our Google reviews](GOOGLE-REVIEWS-LINK)
+
+---
+
 ## 💡 Why work with us
 
 - ✅ **15+ years of experience** — building websites and brands on the web since 2011
 - ✅ **WordPress & WooCommerce specialists** — custom themes, plugins and stores, not just templates
+- ✅ **Rated 5.0 on Google** — from 63 client reviews
 - ✅ **Global clients** — trusted by businesses in the US, UK, Australia and India
 - ✅ **End-to-end service** — from idea and design to development, launch and ongoing support
 
