@@ -113,7 +113,7 @@ A few websites we've built — see the full list on our [portfolio](https://luja
 > *"Great working with Jalil and his team — very experienced with WooCommerce, Divi, WordPress and plugin building."*
 > — **Murtaza Husain**, India
 
-👉 [Read all our Google reviews](GOOGLE-REVIEWS-LINK)
+👉 [Read all our Google reviews](https://share.google/vyCQBOkWDRsz1Mp6K)
 
 ---
 
