@@ -5,7 +5,7 @@
 <a href="https://lujayninfoways.com">
   <picture>
     <!-- White logo: shown when the visitor uses GitHub dark mode -->
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR-ORG/.github/main/profile/logo-white.png" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akramlujayn/.github/main/profile/logo-white.png" />
     <!-- Colour logo: shown in GitHub light mode -->
     <source media="(prefers-color-scheme: light)" srcset="https://lujayninfoways.com/wp-content/uploads/2022/08/lujiyn-5.png" />
     <img src="https://lujayninfoways.com/wp-content/uploads/2022/08/lujiyn-5.png" alt="Lujayn Infoways" width="260" />
