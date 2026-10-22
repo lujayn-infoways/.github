@@ -4,11 +4,9 @@
 
 <a href="https://lujayninfoways.com">
   <picture>
-    <!-- White logo: shown when the visitor uses GitHub dark mode -->
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lujayn-infoways/.github/main/profile/logo-white.png" />
-    <!-- Dark logo: shown in GitHub light mode -->
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lujayn-infoways/.github/main/profile/logo-dark.png" />
-    <img src="https://raw.githubusercontent.com/lujayn-infoways/.github/main/profile/logo-dark.png" alt="Lujayn Infoways" width="260" />
+    <source media="(prefers-color-scheme: dark)" srcset="logo-white.png" />
+    <source media="(prefers-color-scheme: light)" srcset="logo-dark.png" />
+    <img src="logo-dark.png" alt="Lujayn Infoways" width="260" />
   </picture>
 </a>
 
