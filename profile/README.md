@@ -41,7 +41,7 @@ We build high-performance websites, online stores and apps for businesses across
 
 ---
 
-## 🛠️ Our tech stack
+## 🛠️ Our tech stack 
 
 **CMS & eCommerce**
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
