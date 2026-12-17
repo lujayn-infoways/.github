@@ -1,4 +1,4 @@
-<!-- Save this file as: profile/README.md (logos go in the same profile folder) -->
+<!-- Save this file as: profile/README.md (logos go in the same profile folder ) -->
 
 <div align="center">
 
